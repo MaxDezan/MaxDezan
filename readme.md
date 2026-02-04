@@ -13,7 +13,7 @@
 
 <p align="left">
   Hi! My name is Max Dezan, I´m 20 and a beginner Full Stack Developer. 
-  My goal is to become a professional UI/UX Designer, but for now i am focusing on learning Java and OOP. Im currently at my 2nd semester at 
+  My goal is to become a professional UI/UX Designer, but for now i am focusing on learning Java and OOP. Im currently at my 3rd semester at 
   Systems Development major.
 </p>
 
@@ -53,12 +53,12 @@
 
 ---
 
-<p align="center">
+<!--- <p align="center">
   <img 
     src = "azumanga.gif" 
     width = "600px"
     height = "150px"
     alt="azumanga gif" 
     />
-</p>
+</p> --->
 
