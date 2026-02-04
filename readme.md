@@ -51,8 +51,6 @@
   <img alt="Photoshop" title="pshop" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg" />
   </p>
 
----
-
 <!--- <p align="center">
   <img 
     src = "azumanga.gif" 
