@@ -13,7 +13,7 @@
 
 <p align="left">
   Hi! My name is Max Dezan, I´m 20 and a beginner Full Stack Developer. 
-  My goal is to become a professional UI/UX Designer, but for now i am focusing on learning FrontEnd technologies such as JS, React and more. Im currently at my 3rd semester at 
+  My goal is to become a professional UI/UX Designer, but for now i am focusing on learning design fundamentals. Im currently at my 4th semester at 
   Systems Development major.
 </p>
 
